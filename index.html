@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Cleteco Energy: climate evidence others can check</title>
+<meta name="description" content="Claimate by Cleteco Energy seals environmental data where it is measured and gives your auditor a file they can re-run. Start with one site.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#home" aria-label="Cleteco Energy, home">
+    <svg viewBox="0 0 40 48" aria-hidden="true"><path fill="#6BC839" d="M20 1C28 11 37 20 37 31a17 16 0 0 1-34 0C3 20 12 11 20 1Z"/><path fill="#0A1F12" d="m15.5 22 7.5-3-2.500 9H26L17 46l1.500-12H13Z"/></svg>
+    <span><b>Cleteco</b> Energy</span>
+  </a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#claimate">Claimate</a>
+    <a href="#projects">Projects</a>
+    <a href="#record">Track record</a>
+    <a href="#impact">Impact</a>
+    <a href="#partners">Partners</a>
+    <a href="#events">Events</a>
+    <a href="#company">Company</a>
+    <a class="btn" href="#start">Start with one site</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<article id="home" data-title="Cleteco Energy: climate evidence others can check" data-desc="Claimate by Cleteco Energy seals environmental data where it is measured and gives your auditor a file they can re-run. Start with one site.">
+  <section class="hero">
+    <img class="bg" src="img/meter.jpg" alt="" width="2400" height="1350">
+    <div class="in">
+      <h1>Prove the saving. Prove the tonne. Prove it to whoever asks.</h1>
+      <p class="lead">Claimate seals environmental data where it is measured, checks it, and gives your auditor a file they can re-run without us.</p>
+      <p class="acts"><a class="btn" href="#start">Start with one site</a> <a class="btn line" href="#claimate">See how Claimate works</a></p>
+      <p class="note">The small seal on a meter shows whether anyone has opened it. We do the same for climate data.</p>
+    </div>
+      </section>
+
+  <section class="band cream">
+    <div class="in split">
+      <div>
+        <h2>1.077 billion carbon credits had been issued and not used by the end of 2025.</h2>
+        <p>It was the first time that stock passed one billion. Credits go unused for many reasons. We work on the one we can fix: a buyer often can’t check what sits behind the number.</p>
+        <p class="src">Source: Climate Focus, Carbon Markets 2025 Review, January 2026, page 10. Covers the 12 crediting standards it tracks.</p>
+      </div>
+      <figure class="stock">
+        <canvas id="stock" role="img" aria-label="A field of 1,077 small squares, one for each million unused credits. The last 90, in amber, were added during 2025."></canvas>
+        <figcaption>Each square is one million unused credits. The amber ones were added in 2025.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band deep">
+    <div class="in">
+      <h2>Go on, change a reading.</h2>
+      <p class="lead">Pick one of these meter readings and move the slider. Every seal after it stops matching, and anyone holding the file can see where.</p>
+      <div id="chain" class="chain" role="group" aria-label="Six sealed meter readings"></div>
+      <div class="ctl">
+        <label for="edit">Reading <output id="which">3</output>: <output id="val">412</output> kWh</label>
+        <input type="range" id="edit" min="300" max="520" value="412">
+        <button class="btn line" id="reset" type="button">Put it back</button>
+      </div>
+      <p id="verdict" class="verdict" aria-live="polite">All six seals match.</p>
+      <p class="src">Sample readings. The seals are real SHA-256 codes, calculated in your browser.</p>
+    </div>
+  </section>
+
+  <section class="band white">
+    <div class="in">
+      <h2>Six kinds of site. One chain of evidence.</h2>
+      <p class="lead">The sensors change and the calculation rules change. The way we protect the evidence stays the same.</p>
+      <div class="tiles">
+        <a href="#projects"><img src="img/rooftop.jpg" alt="Cooling units and water tanks on a city rooftop" loading="lazy"><span>Buildings and cooling<em>Pilot stage</em></span></a>
+        <a href="#projects"><img src="img/biogas.jpg" alt="Two green domed biogas tanks in a field" loading="lazy"><span>Waste to biogas<em>Proposal</em></span></a>
+        <a href="#projects"><img src="img/clarifiers.jpg" alt="Eight round wastewater tanks seen from above" loading="lazy"><span>Wastewater<em>Early scoping</em></span></a>
+        <a href="#projects"><img src="img/hydro.jpg" alt="Water rushing from a hydropower dam in a forested valley" loading="lazy"><span>Clean energy<em>Framework signed</em></span></a>
+        <a href="#projects"><img src="img/mangrove.jpg" alt="Young mangroves in shallow water at sunset" loading="lazy"><span>Nature and coasts<em>Design stage</em></span></a>
+        <a href="#projects"><img src="img/textile.jpg" alt="Threads running through an industrial weaving loom" loading="lazy"><span>Textiles<em>Concept</em></span></a>
+      </div>
+      <p class="src">Illustrative images. They do not show Cleteco projects.</p>
+    </div>
+  </section>
+
+  <section class="band pale">
+    <div class="in">
+      <h2>Where we are, stated precisely</h2>
+      <dl class="nums">
+        <div><dt>1</dt><dd>pilot completed, across three UK primary-care sites</dd></div>
+        <div><dt>3</dt><dd>countries with signed letters of intent or framework agreements: the UK, India and Nepal</dd></div>
+        <div><dt>2</dt><dd>clean-tech competitions where we reached the final in 2026</dd></div>
+        <div><dt>0</dt><dd>credits issued or verified by us. That one stays at zero, by design</dd></div>
+      </dl>
+      <p><a class="more" href="#record">See the full track record</a></p>
+    </div>
+  </section>
+
+  <section class="band white">
+    <div class="in"><h2>Competitions and programmes we have taken part in</h2>
+      <ul class="marks">
+        <li><span class="lg"><img src="img/logos/tetra-tech.png" alt="Tetra Tech logo" loading="lazy"></span><b>CleanTech Cup</b><span>Finalist, 2026</span></li>
+        <li><span class="lg"><img src="img/logos/energy-tech-challengers.png" alt="Energy Tech Challengers logo" loading="lazy"></span><b>Energy Tech Challengers Asia</b><span>Finalist, 2026</span></li>
+        <li><span class="lg"><img src="img/logos/umaginetn.png" alt="UmagineTN logo" loading="lazy"></span><b>UmagineTN</b><span>Semi-finalist, 2026</span></li>
+        <li><span class="lg"><img src="img/logos/sustainable-ventures.png" alt="Sustainable Ventures symbol" loading="lazy"></span><b>UK National Climate Tech Accelerator</b><span>Participant, 2025 to 2026</span></li>
+        <li><span class="lg"><img src="img/logos/climate-innovation-platform.png" alt="Climate Innovation Platform logo" loading="lazy"></span><b>CIP Springboard</b><span>Participant, 2026</span></li>
+        <li><span class="lg"><img src="img/logos/zero-emissions-fund.png" alt="Zero Emissions Fund logo" loading="lazy"></span><b>Investment Program</b><span>Joined, 2026</span></li>
+      </ul>
+      <p class="src">These are competitions we pitched in and programmes we joined. None of these organisations endorses our product.</p>
+      <p><a class="more" href="#events">See each one, with dates</a></p>
+    </div>
+  </section>
+
+  <section class="band green">
+    <div class="in">
+      <p class="shout">We never issue credits. We never verify our own data.</p>
+      <p class="lead">Cleteco protects the evidence. An independent, accredited body checks it. Ask anyone selling you digital monitoring whether they keep those two jobs apart.</p>
+      <p><a class="more" href="#limits">Read what we do not claim</a></p>
+    </div>
+  </section>
+</article>
+
+<!-- CLAIMATE -->
+<article id="claimate" data-title="Claimate: digital measurement, reporting and verification" data-desc="Claimate turns meter readings, bills and site records into one sealed evidence file that an independent auditor can open, question and recalculate.">
+  <section class="top deep pic" style="--p:url(../img/evidence.jpg)">
+    <div class="in">
+      <h1>The evidence file your auditor can re‑run.</h1>
+      <p class="lead">Claimate is Cleteco’s platform for digital measurement, reporting and verification, or dMRV. It turns meter readings, bills and site records into one sealed file that an independent auditor can open, question and recalculate.</p>
+      <p class="acts"><a class="btn" href="#start">Start with one site</a></p>
+    </div>
+    <span class="tag">Illustrative image</span>
+  </section>
+
+  <section class="band cream">
+    <div class="in">
+      <h2>dMRV in plain words</h2>
+      <div class="three">
+        <div><h3>Measurement</h3><p>What did the site use, make or avoid? The answer comes from meters, bills and records, with the margin of error shown.</p></div>
+        <div><h3>Reporting</h3><p>Which rule turns those readings into a carbon figure? The rule, its version and every input stay attached to the answer.</p></div>
+        <div><h3>Verification</h3><p>Does the figure stand up? Someone accredited and independent decides that. It is never us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band white">
+    <div class="in">
+      <h2>From a meter to a decision, in four steps</h2>
+      <ol class="steps">
+        <li><h3>Collect</h3><p>Register a site and add its bills, meter readings and documents. Claimate shows what is still missing.</p></li>
+        <li><h3>Seal</h3><p>Each file gets a digital seal. If anyone edits it later, the seal no longer matches.</p></li>
+        <li><h3>Calculate</h3><p>The right method runs on the sealed data and shows its working, including the uncertainty.</p></li>
+        <li><h3>Hand over</h3><p>Your auditor gets time-limited access to that one evidence file, and nothing else.</p></li>
+      </ol>
+      <div class="lanes" role="img" aria-label="Who does what: the site owner measures, Cleteco protects the evidence, an accredited verifier checks it and a registry issues credits.">
+        <div><b>Site owner</b><span>Measures</span></div>
+        <div class="us"><b>Cleteco</b><span>Seals and calculates</span></div>
+        <div><b>Accredited verifier</b><span>Checks and signs</span></div>
+        <div><b>Registry</b><span>Issues credits</span></div>
+      </div>
+      <p class="src">Four separate roles. We only ever hold the second one.</p>
+    </div>
+  </section>
+
+  <section class="band deep">
+    <div class="in split">
+      <div>
+        <h2>Two witnesses are harder to fool than one.</h2>
+        <p>A site’s own meter is one witness. A second source, such as another meter or open satellite data, is the other. Claimate asks one question: is the gap between them bigger than their combined margin of error?</p>
+        <p>If it isn’t, that is evidence. If it is, someone needs to look.</p>
+      </div>
+      <div class="wit">
+        <svg id="wit" viewBox="0 0 520 170" role="img" aria-label="Meter reading compared with an independent estimate"></svg>
+        <label for="w1">Meter reading: <output id="w1o">108</output> units</label>
+        <input type="range" id="w1" min="60" max="140" value="108">
+        <label for="w2">Meter margin of error: ± <output id="w2o">6</output> units</label>
+        <input type="range" id="w2" min="1" max="20" value="6">
+        <p id="wv" class="verdict" aria-live="polite">The two sources agree.</p>
+        <p class="src">Sample figures. The independent estimate is 100 units, ± 10.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band white">
+    <div class="in">
+      <h2>What your auditor receives</h2>
+      <div class="acc">
+        <details open><summary>The original records</summary><p>Every bill, reading and document, so each figure can be worked out again from the start.</p></details>
+        <details><summary>The seals</summary><p>A code for each record that changes if the record changes. It shows what was sealed, and when.</p></details>
+        <details><summary>The method and its version</summary><p>Which calculation produced which number, with the factors it used and where they came from.</p></details>
+        <details><summary>The margin of error</summary><p>How sure we are about each result, given as a range rather than a single confident figure.</p></details>
+        <details><summary>The gaps</summary><p>What was missing, what we estimated and what we couldn’t settle. Your auditor sees it before they have to ask.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band pale">
+    <div class="in">
+      <h2>What works today, and what doesn’t yet</h2>
+      <p class="lead">Claimate is a working platform at pilot stage.</p>
+      <div class="three stage">
+        <div><h3>Working</h3><ul><li>Site set-up and document upload</li><li>Checks that show which rules apply</li><li>Carbon calculations with a margin of error</li><li>Sealed evidence files</li><li>Time-limited access for auditors</li></ul></div>
+        <div><h3>In testing</h3><ul><li>Checks against open satellite and climate data</li><li>Live connections to meters and sensors</li><li>A demo portfolio that runs on made-up data</li></ul></div>
+        <div><h3>Next</h3><ul><li>Digitally signed credentials</li><li>Direct links to carbon registries</li><li>Machine learning that spots unusual or missing data</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cream">
+    <div class="in">
+      <h2>Four questions to ask any dMRV provider, including us</h2>
+      <dl class="qa">
+        <div><dt>Do you issue or verify what you measure?</dt><dd>We don’t. A company that profits from the answer shouldn’t be the one checking it.</dd></div>
+        <div><dt>Can someone re-run the numbers without you?</dt><dd>That is what the evidence file is for. It holds the records, the method and the seals.</dd></div>
+        <div><dt>What happens when data is missing?</dt><dd>We mark the gap and say how we handled it. We don’t smooth it over.</dd></div>
+        <div><dt>What won’t you claim?</dt><dd>We keep a public list. <a href="#limits">Read what we do not claim</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+</article>
+
+<!-- PROJECTS -->
+<article id="projects" data-title="Projects: buildings, biogas, water, energy, nature, textiles" data-desc="Where Cleteco is applying Claimate, from a completed UK primary-care pilot to biogas, wastewater, clean energy and nature projects, each shown at its true stage.">
+  <section class="top deep pic film">
+    <img class="bg" src="img/delta.jpg" alt="" width="2400" height="1350">
+    <div class="in">
+      <h1>From a clinic roof to a river delta.</h1>
+      <p class="lead">Every project below carries its real stage. Nothing here is described as finished until it is.</p>
+    </div>
+        <span class="tag">Illustrative image</span>
+  </section>
+  <section class="band cream">
+    <div class="in">
+      <div class="filter" role="group" aria-label="Show projects by stage">
+        <button type="button" aria-pressed="true" data-f="all">All stages</button>
+        <button type="button" aria-pressed="false" data-f="pilot">Pilot</button>
+        <button type="button" aria-pressed="false" data-f="agree">Agreement or proposal</button>
+        <button type="button" aria-pressed="false" data-f="early">Early work</button>
+      </div>
+      <div class="cards">
+        <section data-s="pilot"><img src="img/rooftop.jpg" alt="Cooling units and water tanks on a city rooftop" loading="lazy"><div><h2>Buildings and cooling</h2><p class="chip">Pilot stage</p><p>A three-site pilot in UK primary care ran from April to July 2026. A building-energy pilot in India is being prepared, with its report planned for January 2027.</p><p class="meas">We measure electricity, gas, cooling output and running hours.</p></div></section>
+        <section data-s="agree"><img src="img/biogas.jpg" alt="Two green domed biogas tanks in a field" loading="lazy"><div><h2>Waste to biogas</h2><p class="chip">Proposal</p><p>We have proposed a monitoring set-up for a large plant in India that turns city waste into gas. Terms are still being discussed.</p><p class="meas">We would measure waste received, gas volume, methane content and energy sent out.</p></div></section>
+        <section data-s="early"><img src="img/clarifiers.jpg" alt="Eight round wastewater tanks seen from above" loading="lazy"><div><h2>Wastewater</h2><p class="chip">Early scoping</p><p>We are reviewing plant data to find out how much methane sewage treatment really gives off, and how much could be captured.</p><p class="meas">We would measure inflow, organic load, gas volume and engine hours.</p></div></section>
+        <section data-s="agree"><img src="img/hydro.jpg" alt="Water rushing from a hydropower dam in a forested valley" loading="lazy"><div><h2>Clean energy</h2><p class="chip">Framework signed</p><p>A framework agreement with a carbon-project developer in Nepal sets out how we could work together. No project has started under it yet.</p><p class="meas">We would measure output hour by hour and match it to the grid.</p></div></section>
+        <section data-s="early"><img src="img/mangrove.jpg" alt="Young mangroves in shallow water at sunset" loading="lazy"><div><h2>Nature and coasts</h2><p class="chip">Design stage</p><p>We are designing how to follow mangrove and farm projects over years, using field plots and open satellite images. There is no live site yet.</p><p class="meas">We would measure plant cover, survival, water level and growth.</p></div></section>
+        <section data-s="early"><img src="img/textile.jpg" alt="Threads running through an industrial weaving loom" loading="lazy"><div><h2>Textiles</h2><p class="chip">Concept</p><p>We have concept work on dye-house energy and textile recycling, where exporters face growing questions about their footprint.</p><p class="meas">We would measure steam, power, water and material in and out.</p></div></section>
+      </div>
+      <p class="src">Illustrative images. They do not show Cleteco projects.</p>
+    </div>
+  </section>
+  <section class="band green">
+    <div class="in split">
+      <div><h2>Our first pilot, told straight</h2><p class="lead">Three primary-care sites in England, April to July 2026, at no cost to the client.</p></div>
+      <div>
+        <p><b>What we did.</b> We built an energy and carbon baseline for each building from bills and building records, without a site visit.</p>
+        <p><b>What we learned.</b> The records are the hard part. Some were incomplete or out of date, and a clear list of gaps turned out to be as useful as the total.</p>
+        <p><b>What it doesn’t show.</b> The figures are our own calculations. No independent body has checked them, and no saving has been measured.</p>
+        <p><b>What you should know.</b> The client’s contact for the pilot is also a director and shareholder of Cleteco.</p>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- RECORD -->
+<article id="record" data-title="Track record and milestones" data-desc="Cleteco Energy’s milestones since October 2025 and the exact stage of every live piece of work, from early scoping to completed pilot.">
+  <section class="top green"><div class="in"><h1>Where we are, stated precisely.</h1><p class="lead">We are a young company. This page lists what has happened, what is signed and what is still a conversation.</p></div></section>
+  <section class="band cream">
+    <div class="in"><h2>Milestones</h2>
+      <ol class="time">
+        <li><time datetime="2025-10">October 2025</time><p><b>Cleteco Energy Ltd is registered</b> in England and Wales, on 9 October.</p></li>
+        <li><time datetime="2025-12">December 2025</time><p><b>We join the UK National Climate Tech Accelerator.</b></p></li>
+        <li><time datetime="2026-01">January 2026</time><p><b>Claimate goes on show</b> at our stand at UmagineTN in Chennai, where we reach the semi-final and are invited to the final pitch round.</p></li>
+        <li><time datetime="2026-04">April 2026</time><p><b>Our first pilot starts</b>, in UK primary care.</p></li>
+        <li><time datetime="2026-05">May 2026</time><p><b>Finalist, Tetra Tech CleanTech Cup</b>, at UKREiiF in Leeds. A university research group in England signs a letter of intent with us.</p></li>
+        <li><time datetime="2026-07">July 2026</time><p><b>First pilot completed.</b> Framework agreements signed with a project developer in Nepal and an industrial group in India, and a letter of intent with a hospitality company in India.</p></li>
+        <li><time datetime="2026-08">August 2026</time><p><b>Finalist, Energy Tech Challengers Asia.</b> We also confirm our place on the CIP Springboard in Birmingham, and sign a memorandum with two engineering consultancies in India.</p></li>
+        <li><time datetime="2026-10">October 2026</time><p><b>Two advisers join</b>, Piet Warnaar and Romanas Savickas.</p></li>
+        <li><time datetime="2026-12">December 2026</time><p><b>We join the Zero Emissions Fund Investment Program</b>, in its second cohort.</p></li>
+        <li class="next"><time datetime="2027-01">January 2027</time><p><b>Planned:</b> the report from our building-energy pilot in India.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band white">
+    <div class="in"><h2>The stage of each piece of work</h2>
+      <p>We name organisations only when they have agreed in writing. Until then, we describe the work.</p>
+      <ul class="bars">
+        <li style="--w:83%"><b>UK primary care, three sites</b><span>Pilot completed</span></li>
+        <li style="--w:50%"><b>Carbon-project developer, Nepal</b><span>Framework signed</span></li>
+        <li style="--w:50%"><b>Industrial group, India</b><span>Framework signed</span></li>
+        <li style="--w:33%"><b>Building energy, India</b><span>Pilot being prepared</span></li>
+        <li style="--w:33%"><b>Waste-to-biogas plant, India</b><span>Proposal</span></li>
+        <li style="--w:17%"><b>Wastewater plants, India</b><span>Early scoping</span></li>
+      </ul>
+      <p class="src">Stages in order: scoping, proposal, agreement signed, pilot in progress, pilot completed, independently verified. Nothing has reached the last stage yet. Framework agreements do not commit either side to a project. As of December 2026.</p>
+    </div>
+  </section>
+  <section class="band pale">
+    <div class="in"><h2>What we have signed, and what each paper means</h2>
+      <p>Most of these are statements of intent. We say so, because a signature isn’t the same as a finished project.</p>
+      <div class="rows">
+        <div><b>Two engineering consultancies, India</b><span>Memorandum of understanding to prepare joint proposals. It doesn’t commit anyone to a project.</span><i>August 2026</i></div>
+        <div><b>Industrial group, India</b><span>Memorandum of understanding on carbon, energy, water and waste projects. Not binding.</span><i>July 2026</i></div>
+        <div><b>Carbon-project developer, Nepal</b><span>Framework agreement. Each project needs its own agreement.</span><i>July 2026</i></div>
+        <div><b>Hospitality company, India</b><span>Letter of intent on energy and cooling. Not binding. The planned audit hasn’t taken place.</span><i>July 2026</i></div>
+        <div><b>Electrolyser maker, UK</b><span>Letter of support for one green-hydrogen proposal.</span><i>June 2026</i></div>
+        <div><b>University research group, England</b><span>Letter of intent for one Earth-observation research bid. The bid wasn’t funded.</span><i>May 2026</i></div>
+      </div>
+      <p><a class="more" href="#events">See competitions and programmes</a></p>
+    </div>
+  </section>
+</article>
+
+<!-- IMPACT -->
+<article id="impact" data-title="Impact: what has been measured, and what has been checked" data-desc="Cleteco publishes only the climate impact that an independent body has checked. Today that figure is zero. See what has to happen for it to change.">
+  <section class="top deep zero"><div class="in">
+    <p class="huge" aria-hidden="true">0</p>
+    <div><h1>Zero verified tonnes, so far.</h1><p class="lead">It would be easy to publish the impact we expect. We would rather publish the impact someone else has checked. When this number changes, there will be a signature behind it that isn’t ours.</p></div>
+  </div></section>
+  <section class="band cream">
+    <div class="in"><h2>How a tonne earns its place here</h2>
+      <ol class="ladder">
+        <li class="done"><b>Recorded</b><p>Real data from a real site. <em>Reached: three primary-care sites.</em></p></li>
+        <li class="done"><b>Calculated</b><p>A baseline with its method and its gaps. <em>Reached: the same three sites.</em></p></li>
+        <li><b>Compared</b><p>A before and after, measured the same way. <em>Next: our building-energy pilot in India.</em></p></li>
+        <li><b>Checked</b><p>An accredited body tests the evidence and signs its opinion.</p></li>
+        <li><b>Published</b><p>The figure appears on this page, with the name of whoever checked it.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band white">
+    <div class="in split">
+      <div><h2>What we will count</h2><ul class="ticks"><li>Tonnes of carbon dioxide equivalent avoided or removed, and checked by an accredited body</li><li>Energy saved, measured before and after</li><li>Sites where the evidence was good enough for a lender, buyer or regulator to act on</li></ul></div>
+      <div><h2>What we won’t</h2><ul class="crosses"><li>Forecasts, targets or the size of a market</li><li>A partner’s results that we didn’t measure</li><li>Figures from our demo, which runs on made-up data</li></ul></div>
+    </div>
+  </section>
+  <section class="band pic deep film clean">
+    <img class="bg" src="img/mangrove-hero.jpg" alt="" width="2400" height="1350">
+    <div class="in"><p class="shout">Good projects deserve proof that lasts as long as they do.</p></div>
+    <span class="tag">Illustrative image</span>
+  </section>
+</article>
+
+<!-- PARTNERS -->
+<article id="partners" data-title="Partners and clients" data-desc="Who Cleteco works with, from site owners and project developers to engineers and researchers, and why independent verifiers stay at arm’s length.">
+  <section class="top deep pic film">
+    <img class="bg" src="img/hydro-hero.jpg" alt="" width="2400" height="1350">
+    <div class="in"><h1>Good evidence takes more than one company.</h1><p class="lead">You know the site. We know the evidence. The best projects bring both together early.</p><p class="acts"><a class="btn" href="#start">Work with us</a></p></div>
+    <span class="tag">Illustrative image</span>
+  </section>
+  <section class="band cream">
+    <div class="in"><h2>Who we work with</h2>
+      <div class="three four">
+        <div><h3>Site owners</h3><p>Clinics, hotels, factories and utilities that have to show what they use and what they save.</p></div>
+        <div><h3>Project developers</h3><p>Teams building biogas, clean-energy and nature projects who need monitoring that a buyer will accept.</p></div>
+        <div><h3>Engineers and sensor makers</h3><p>People who install the meters. We make their readings count for more.</p></div>
+        <div><h3>Researchers</h3><p>Groups that test how far satellites and models can be trusted, and tell us when they can’t.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="band white">
+    <div class="in"><h2>Our clients and partners</h2>
+      <p class="lead">Names appear here once each organisation has agreed in writing. We ask first, every time.</p>
+      <ul class="slots">
+        <li><b>Primary-care group</b><span>England. Pilot client, 2026</span></li>
+        <li><b>Carbon-project developer</b><span>Nepal. Framework partner</span></li>
+        <li><b>Industrial group</b><span>India. Framework partner</span></li>
+        <li><b>Building-sensor company</b><span>India. Cooperation agreement in progress</span></li>
+        <li><b>University research group</b><span>England. Letter of intent</span></li>
+        <li><b>Hospitality company</b><span>India. Letter of intent</span></li>
+        <li><b>Engineering consultancies</b><span>India. Memorandum of understanding</span></li>
+        <li><b>Electrolyser maker</b><span>UK. Letter of support</span></li>
+        <li><b>Your organisation</b><span><a href="#start">Start with one site</a></span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="band green">
+    <div class="in split"><h2>Verifiers aren’t our partners. That is the point.</h2><p class="lead">When a project is ready to be checked, the accredited verifier gets everything they ask for. We won’t share fees with them, and we won’t put their logo next to ours.</p></div>
+  </section>
+</article>
+
+<!-- EVENTS -->
+<article id="events" data-title="Events, programmes and how to take part" data-desc="Programmes, competitions and conferences Cleteco has taken part in since 2025, and how to invite the team or offer a pilot site.">
+  <section class="top green"><div class="in"><h1>We show up, and we show our working.</h1><p class="lead">Competitions we have pitched in, programmes we have joined, and three ways you can take part.</p></div></section>
+  <section class="band cream">
+    <div class="in"><h2>Competitions</h2>
+      <div class="rows logo">
+        <div><span class="lg"><img src="img/logos/tetra-tech.png" alt="Tetra Tech logo" loading="lazy"></span><b>Tetra Tech CleanTech Cup</b><span>UKREiiF, Leeds, May 2026</span><i>Finalist</i></div>
+        <div><span class="lg"><img src="img/logos/energy-tech-challengers.png" alt="Energy Tech Challengers logo" loading="lazy"></span><b>Energy Tech Challengers Asia</b><span>Climate Software X category, August 2026</span><i>Finalist</i></div>
+        <div><span class="lg"><img src="img/logos/umaginetn.png" alt="UmagineTN logo" loading="lazy"></span><b>UmagineTN 2026</b><span>Government of Tamil Nadu technology summit, Chennai, January 2026</span><i>Semi-final, then invited to the final pitch round</i></div>
+      </div>
+      <p class="src">These are the stages we reached. We don’t claim a win in any of them.</p>
+    </div>
+  </section>
+  <section class="band pale">
+    <div class="in"><h2>Programmes</h2>
+      <div class="rows logo">
+        <div><span class="lg"><img src="img/logos/sustainable-ventures.png" alt="Sustainable Ventures symbol" loading="lazy"></span><b>UK National Climate Tech Accelerator</b><span>Run by Sustainable Ventures with Barclays Eagle Labs, December 2025 to September 2026</span><i>Participant</i></div>
+        <div><span class="lg"><img src="img/logos/climate-innovation-platform.png" alt="Climate Innovation Platform logo" loading="lazy"></span><b>CIP Springboard</b><span>Climate Innovation Platform, University of Birmingham, supported by HSBC UK. Place confirmed August 2026</span><i>Participant</i></div>
+        <div><span class="lg"><img src="img/logos/zero-emissions-fund.png" alt="Zero Emissions Fund logo" loading="lazy"></span><b>Zero Emissions Fund Investment Program</b><span>Cohort 2, December 2026</span><i>Joined</i></div>
+      </div>
+      <p class="src">A place on a programme is not an endorsement of our product by the people who run or fund it.</p>
+    </div>
+  </section>
+  <section class="band white">
+    <div class="in"><h2>Conferences and events</h2>
+      <div class="filter" role="group" aria-label="Show events by role"><button type="button" aria-pressed="true" data-f="all">All</button><button type="button" aria-pressed="false" data-f="show">Exhibited or pitched</button><button type="button" aria-pressed="false" data-f="att">Attended</button></div>
+      <div class="rows ev">
+        <div data-s="att"><b>Watt’s Next</b><span>Chennai, 9 December 2026</span><i>Attended</i></div>
+        <div data-s="att"><b>GNFZ Net Zero Connect</b><span>Chennai, 20 November 2026</span><i>Attended</i></div>
+        <div data-s="att"><b>Building Better Homes</b><span>Thiruvananthapuram, 5 June 2026</span><i>Attended</i></div>
+        <div data-s="show"><b>UKREiiF</b><span>Leeds, 20 May 2026</span><i>Pitched</i></div>
+        <div data-s="att"><b>International Textile Summit 360</b><span>Coimbatore, 29 January 2026</span><i>Attended</i></div>
+        <div data-s="show"><b>UmagineTN</b><span>Chennai, 8 and 9 January 2026</span><i>Exhibited</i></div>
+        <div data-s="att"><b>Climate Proofing MSMEs</b><span>Chennai, 17 December 2025</span><i>Attended</i></div>
+      </div>
+    </div>
+  </section>
+  <section class="band cream">
+    <div class="in"><h2>Take part</h2>
+      <div class="three">
+        <div><h3>Offer a site</h3><p>One building, plant or plot is enough. Bring the records you already have, however messy.</p></div>
+        <div><h3>Test our evidence</h3><p>Verifiers and researchers: open a sample file and try to break it. Tell us what you would refuse to sign.</p></div>
+        <div><h3>Invite us</h3><p>We will talk about what digital monitoring can prove, and what it can’t. No sales deck.</p></div>
+      </div>
+      <p><a class="btn" href="#start">Get in touch</a></p>
+    </div>
+  </section>
+</article>
+
+<!-- COMPANY -->
+<article id="company" data-title="Company: who we are and why we started" data-desc="Cleteco Energy Ltd is a UK-registered climate technology company with people in Austria and India. Meet the team behind Claimate.">
+  <section class="top deep"><div class="in"><h1>We build the layer underneath a climate claim.</h1><p class="lead">Cleteco Energy is a climate technology company registered in England and Wales, with people in Austria and India.</p></div></section>
+  <section class="band cream">
+    <div class="in split"><h2>Why we exist</h2><div><p class="lead">Climate claims have moved faster than the data behind them. Audits happen once in a while, evidence rarely travels when a claim is questioned, and money waits for proof that self-reported figures can’t give.</p><p>We started Cleteco to build what sits under a claim, not on top of it. And we keep it independent of anyone who profits from the answer.</p></div></div>
+  </section>
+  <section class="band white">
+    <div class="in"><h2>What we stand for</h2>
+      <div class="three">
+        <div><h3>Say what we can prove</h3><p>If there is no document behind it, it doesn’t go on this website.</p></div>
+        <div><h3>Keep the roles apart</h3><p>We protect evidence. Other people check it. We don’t blur the line to win work.</p></div>
+        <div><h3>Write so anyone can follow</h3><p>If a sentence needs a glossary, we rewrite the sentence.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="band pale">
+    <div class="in"><h2>The team</h2>
+      <ul class="team">
+        <li><b>Bose Sumantraa</b><span>Co-founder and CEO</span></li>
+        <li><b>Mufaddal Kapasi</b><span>Co-founder and CTO</span></li>
+        <li><b>Simon Uebleis</b><span>Policy, regulation and grants</span></li>
+        <li><b>Saravanna</b><span>Business development, India and Asia-Pacific</span></li>
+        <li><b>Oviya Priya</b><span>Projects</span></li>
+        <li><b>Suresh Pachamuthu</b><span>Partnerships</span></li>
+        <li><b>Arfan Asgar</b><span>Software, intern</span></li>
+        <li><b>Piet Warnaar</b><span>Adviser</span></li>
+        <li><b>Romanas Savickas</b><span>Adviser</span></li>
+      </ul>
+    </div>
+  </section>
+</article>
+
+<!-- START -->
+<article id="start" data-title="Start with one site" data-desc="Tell us what you report, to whom, and what gets questioned. We will tell you whether Claimate can help, and say so if it can’t.">
+  <section class="band green">
+    <div class="in split">
+      <div><h1>Start with one site.</h1>
+        <p class="lead">One building, plant or plot, over about twelve weeks. You finish with an evidence file you can put in front of an auditor, a lender or a buyer, whether or not you go further with us.</p>
+        <ol class="mini"><li><b>A 45-minute call.</b> What you report, to whom, and what gets questioned.</li><li><b>A look at your records.</b> We list what is there and what is missing.</li><li><b>A written scope.</b> Time, cost and equipment, before anything is installed.</li></ol>
+      </div>
+      <!-- CONTACT FORM: opens the visitor's email app. To change the address, replace it everywhere in this file. -->
+      <form id="form" novalidate data-email="mufaddal@cleteco-energy.com">
+        <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name">
+        <label for="f-mail">Work email</label><input id="f-mail" name="email" type="email" autocomplete="email" aria-describedby="f-err"><small id="f-err" role="alert"></small>
+        <label for="f-org">Organisation</label><input id="f-org" name="organisation" autocomplete="organization">
+        <label for="f-q">What do you report, to whom, and what gets questioned?</label><textarea id="f-q" name="message" rows="4"></textarea><small>A sentence is plenty.</small>
+        <button class="btn" type="submit">Request a call</button>
+        <p id="f-done" role="status"></p>
+        <small>This opens a message in your email app, ready to send. You can also write to <a href="mailto:mufaddal@cleteco-energy.com">mufaddal@cleteco-energy.com</a>. See <a href="#privacy">how we use your details</a>.</small>
+        <small>If Claimate isn’t right for you, we will say so.</small>
+      </form>
+    </div>
+  </section>
+</article>
+
+<!-- LIMITS -->
+<article id="limits" data-title="What we do not claim" data-desc="A plain list of what Cleteco Energy has not done and does not claim, kept up to date as that changes.">
+  <section class="band deep">
+    <div class="in"><h1>What we do not claim</h1><p class="lead">We would rather show you a short record that holds up than a long one that doesn’t.</p>
+      <dl class="lim">
+        <div><dt>Verified results</dt><dd>No independent body has checked any result of ours yet.</dd></div>
+        <div><dt>Paying clients</dt><dd>We are pre-revenue. Our first pilot was free to the client.</dd></div>
+        <div><dt>Carbon credits</dt><dd>We have issued none, and we never will. Registries do that.</dd></div>
+        <div><dt>An arm’s-length first client</dt><dd>The client’s contact for our first pilot is also a director and shareholder of Cleteco.</dd></div>
+        <div><dt>Live projects in our demo</dt><dd>The public Claimate demo runs on made-up data. It does not show client sites.</dd></div>
+        <div><dt>Endorsement</dt><dd>Programmes and competitions gave us a place, not a recommendation.</dd></div>
+      </dl>
+      <p>Is there something here you want to test? <a href="#start">Ask us for the document behind it</a>.</p>
+    </div>
+  </section>
+</article>
+<!-- PRIVACY -->
+<article id="privacy" data-title="Privacy, cookies and terms" data-desc="What Cleteco Energy does with the details you send us, why this website sets no cookies, and the terms for using it.">
+  <section class="top deep"><div class="in"><h1>Privacy, cookies and terms</h1><p class="lead">This website sets no cookies and does not track you. We only use what you choose to send us.</p><p>Last updated: 25 December 2026</p></div></section>
+  <section class="band white">
+    <div class="in prose">
+      <h2>Privacy</h2>
+      <h3>Who we are</h3>
+      <p>Cleteco Energy Ltd is responsible for the personal information described here. Our registered office is 44 Glenfield Frith Drive, Glenfield, Leicester, LE3 8PQ, United Kingdom. Write to us about privacy at <a href="mailto:mufaddal@cleteco-energy.com">mufaddal@cleteco-energy.com</a>.</p>
+      <h3>What we collect, and why</h3>
+      <p><b>When you contact us.</b> The form on this website opens a message in your own email app. Nothing reaches us until you press send. We then have your name, email address, organisation and whatever you wrote. We use it to reply, to work out whether we can help and to prepare a proposal if you ask for one.</p>
+      <p><b>When you visit.</b> This website is hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security. We don’t receive those logs. The <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a> explains how GitHub uses them.</p>
+      <h3>Our legal basis</h3>
+      <p>We rely on our legitimate interest in answering people who write to us. If you ask us for a proposal or an agreement, we use your details to take the steps you asked for before a contract.</p>
+      <p>You don’t have to give us any information, but we can’t reply without an email address.</p>
+      <h3>Who sees it</h3>
+      <p>The Cleteco people who deal with your enquiry see it. Our people include team members in Austria and India. Microsoft provides our email service and handles messages for us. We don’t sell your details, and we don’t add you to a mailing list because you wrote to us.</p>
+      <p>This means your information may be handled outside the UK and the European Economic Area. Ask us if you want to know which safeguards apply.</p>
+      <h3>How long we keep it</h3>
+      <p>We delete enquiries 12 months after our last contact with you, unless we go on to work together or the law requires us to keep them for longer.</p>
+      <h3>Your rights</h3>
+      <p>You can ask us for a copy of your information, or ask us to correct it, delete it, limit how we use it or pass it on. You can also object to how we use it. Email us and we will reply within one month. We make no automated decisions about you.</p>
+      <p>If you are unhappy with how we handle your information, please tell us first so that we can put it right. You can also complain to the UK <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">Information Commissioner’s Office</a>, or to the data protection authority where you live if you are in the EU.</p>
+
+      <h2>Cookies</h2>
+      <p>We set no cookies, use no analytics and load no advertising. Fonts and pictures all come from this website. The two demonstrations run in your browser, and the numbers you try in them are not sent anywhere.</p>
+
+      <h2>Terms of use</h2>
+      <p>This website gives general information about Cleteco Energy and Claimate. It isn’t professional advice or an offer to enter into a contract. Any work we do for you has its own written agreement.</p>
+      <p>We take care to keep this website accurate, and we correct mistakes when we find them. Project stages can change between updates.</p>
+      <p>The text and design belong to Cleteco Energy Ltd. You may quote from them if you name us as the source. Other organisations’ names and logos belong to them, and showing them here does not mean that they endorse us.</p>
+      <p>We link to some websites that we don’t control, and we aren’t responsible for what they publish.</p>
+      <p>The law of England and Wales applies to these terms. This doesn’t take away any rights that the law gives you where you live.</p>
+    </div>
+  </section>
+</article>
+</main>
+
+<section class="band cta" id="cta"><div class="in"><p class="shout">Bring us one site and one hard question.</p><p><a class="btn" href="#start">Start with one site</a></p></div></section>
+
+<footer>
+  <div class="in">
+    <div><b>Cleteco Energy</b><p>Climate evidence others can check.</p></div>
+    <nav aria-label="Product"><b>Product</b><a href="#claimate">Claimate</a><a href="#projects">Projects</a><a href="#impact">Impact</a></nav>
+    <nav aria-label="Company"><b>Company</b><a href="#company">About us</a><a href="#record">Track record</a><a href="#partners">Partners</a><a href="#events">Events</a></nav>
+    <nav aria-label="Trust"><b>Trust</b><a href="#limits">What we do not claim</a><a href="#privacy">Privacy, cookies and terms</a></nav>
+  </div>
+  <p class="in legal">Cleteco Energy Ltd. Registered in England and Wales, company number 16773757. Registered office: 44 Glenfield Frith Drive, Glenfield, Leicester, LE3 8PQ, United Kingdom.</p>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
